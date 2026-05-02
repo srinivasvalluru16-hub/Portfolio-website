@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srinivas Valluru | Cybersecurity Portfolio</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif;}
+
+body{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    width:100%;
+    top:0;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(12px);
+    z-index:1000;
+}
+
+.logo{color:#00e6e6;font-size:22px;font-weight:bold;}
+
+.nav-links{display:flex;list-style:none;}
+.nav-links li{margin-left:25px;}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    position:relative;
+}
+
+.nav-links a::after{
+    content:'';
+    position:absolute;
+    width:0;
+    height:2px;
+    background:#00e6e6;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+.nav-links a:hover::after{width:100%;}
+.nav-links a.active{color:#00e6e6;}
+
+.menu{display:none;cursor:pointer;font-size:24px;}
+
+@media(max-width:768px){
+    .nav-links{
+        position:absolute;
+        top:60px;
+        right:0;
+        background:black;
+        flex-direction:column;
+        display:none;
+        width:200px;
+    }
+    .nav-links li{margin:15px;}
+    .menu{display:block;}
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-around;
+    padding-top:80px;
+}
+
+.hero img{
+    width:220px;
+    border-radius:50%;
+    border:5px solid #00e6e6;
+    animation:float 4s infinite ease-in-out;
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+.typing{color:#00e6e6;font-size:22px;margin-top:10px;}
+
+/* SECTION */
+section{padding:80px 10%;}
+
+.title{color:#00e6e6;font-size:30px;margin-bottom:20px;}
+
+.card{
+    background:rgba(255,255,255,0.1);
+    backdrop-filter:blur(15px);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:0.3s;
+}
+.card:hover{transform:scale(1.03);}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* SKILLS */
+.bar{height:6px;background:#00e6e6;margin-top:5px;border-radius:5px;}
+
+/* PROFILE TAB */
+.profile-box{
+    display:flex;
+    gap:30px;
+    flex-wrap:wrap;
+}
+.profile-box img{
+    width:200px;
+    border-radius:10px;
+    border:3px solid #00e6e6;
+}
+
+/* ANIMATION */
+.fade{opacity:0;transform:translateY(40px);transition:1s;}
+.fade.show{opacity:1;transform:translateY(0);}
+
+footer{text-align:center;padding:20px;background:black;}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <div class="logo">Srinivas</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#profile">Profile</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h1>Srinivas Valluru</h1>
+        <div class="typing" id="typing"></div>
+        <p>13+ Years IT | Security Analyst | SIEM Expert</p>
+    </div>
+    <img src="https://via.placeholder.com/220" alt="profile">
+</div>
+
+<!-- PROFILE -->
+<section id="profile" class="fade">
+    <h2 class="title">Profile</h2>
+    <div class="card profile-box">
+        <img src="https://via.placeholder.com/200">
+        <div>
+            Experienced IT professional with 13+ years in Software & IT sector including Cybersecurity.
+            Expertise in SIEM, EDR, Cloud Security, Incident Response and Networking.
+
+            <br><br>
+            📍 Hyderabad <br>
+            📧 srinivasvalluru16@gmail.com <br>
+            📱 6302840070
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="fade">
+    <h2 class="title">Skills</h2>
+    <div class="grid">
+        <div class="card">SIEM<div class="bar" style="width:90%"></div></div>
+        <div class="card">Azure Sentinel<div class="bar" style="width:85%"></div></div>
+        <div class="card">EDR Security<div class="bar" style="width:88%"></div></div>
+        <div class="card">Networking<div class="bar" style="width:80%"></div></div>
+        <div class="card">Cybersecurity<div class="bar" style="width:92%"></div></div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="fade">
+    <h2 class="title">Experience</h2>
+    <div class="card">
+        <b>Impact Infotech – Security Analyst</b><br>
+        SIEM, Azure Sentinel, Threat Analysis, Incident Response
+    </div>
+    <div class="card">
+        <b>Progressive InfoTech</b><br>
+        Network Administration
+    </div>
+    <div class="card">
+        <b>SGD Solutions</b><br>
+        Desktop Support Engineer
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="fade">
+    <h2 class="title">Projects</h2>
+    <div class="card">Vulnerability Assessment using Nmap</div>
+    <div class="card">SOC Monitoring Practice Labs</div>
+    <div class="card">Web Security Testing (SQL Injection, XSS)</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="fade">
+    <h2 class="title">Contact</h2>
+    <div class="card">
+        Email: srinivasvalluru16@gmail.com <br>
+        Phone: 6302840070
+    </div>
+</section>
+
+<footer>© 2026 Srinivas Valluru</footer>
+
+<script>
+// typing
+const text=["Security Analyst","SIEM Expert","Cybersecurity Specialist"];
+let i=0,j=0,cur="",del=false;
+
+function type(){
+    if(i<text.length){
+        if(!del && j<=text[i].length) cur=text[i].substring(0,j++);
+        else if(del && j>=0) cur=text[i].substring(0,j--);
+
+        document.getElementById("typing").innerHTML=cur;
+
+        if(j==text[i].length) del=true;
+        if(j==0){del=false;i++;}
+
+        setTimeout(type,del?50:100);
+    }
+}
+type();
+
+// scroll animation
+document.addEventListener("scroll",()=>{
+    document.querySelectorAll(".fade").forEach(el=>{
+        if(el.getBoundingClientRect().top < window.innerHeight-100){
+            el.classList.add("show");
+        }
+    });
+});
+
+// active nav
+const sections=document.querySelectorAll("section");
+const links=document.querySelectorAll(".nav-links a");
+
+window.addEventListener("scroll",()=>{
+    let current="";
+    sections.forEach(sec=>{
+        if(pageYOffset >= sec.offsetTop-100){
+            current=sec.id;
+        }
+    });
+    links.forEach(a=>{
+        a.classList.remove("active");
+        if(a.getAttribute("href")==="#"+current){
+            a.classList.add("active");
+        }
+    });
+});
+
+// mobile menu
+function toggleMenu(){
+    const nav=document.getElementById("navLinks");
+    nav.style.display = nav.style.display==="flex" ? "none":"flex";
+}
+</script>
+
+</body>
+</html>
